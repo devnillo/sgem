@@ -1,0 +1,20 @@
+<?php
+
+use App\Http\Controllers\AuthController;
+use App\Http\Controllers\UserController;
+use Illuminate\Support\Facades\Route;
+
+Route::view('/register', 'auth.register')->name('registerweb');
+Route::post('/register', [UserController::class, 'register'])->name('register');
+// Route::get('/users/{id}', [UserController::class, 'getById']);
+
+// Route::post('/login', [AuthController::class, 'login']);
+// Route::get('/check', [AuthController::class, 'check'])->middleware('auth');
+// Route::get('/refresh', [AuthController::class, 'refresh']);
+
+
+// require __DIR__ . '/user-route.php';
+require __DIR__ . '/escola-rota.php';
+require __DIR__ . '/secretaria-route.php';
+require __DIR__ . '/pessoa-rota.php';
+require __DIR__ . '/responsavel-rota.php';

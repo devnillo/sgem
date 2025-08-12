@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+  --color-primary: oklch(0.60 0.50 210); /* Azul verdadeiro #007BFF */
+  --color-secondary: oklch(0.75 0.30 195); /* Azul mais suave para elementos secundários */
+  --color-background: oklch(0.90 0.15 215); /* Azul muito claro para o fundo */
+  --color-text: oklch(0.35 0.20 220); /* Azul escuro para texto */
+  --color-accent: oklch(0.50 0.55 205); /* Azul saturado para destaques e interações */
+
+  --color-white-bg: oklch(95.7% 0.003 264.542);
+}
